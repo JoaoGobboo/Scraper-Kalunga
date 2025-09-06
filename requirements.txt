@@ -1,0 +1,6 @@
+selenium>=4.35.0
+pandas>=2.3.2
+beautifulsoup4>=4.13.5
+lxml>=6.0.1
+# webdriver-manager atualizado via Git
+webdriver-manager @ git+https://github.com/SergeyPirogov/webdriver_manager.git
